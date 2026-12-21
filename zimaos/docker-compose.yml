@@ -1,0 +1,44 @@
+# For ZimaOS and CasaOS: App Store, Install a customized app, Import.
+# Change the line that ends in ":/media/videos:ro" to the folder that holds your videos.
+name: hv-lane
+services:
+  hv-lane:
+    image: ghcr.io/thursty24/hv-lane:latest
+    container_name: hv-lane
+    restart: unless-stopped
+    stop_grace_period: 30s
+    ports:
+      - target: 3000
+        published: "3000"
+        protocol: tcp
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      # Only for access through a reverse proxy: its address, or a range such as 172.18.0.0/16.
+      TRUST_PROXY: ""
+    volumes:
+      - /DATA/AppData/hv-lane/config:/config
+      - /DATA/AppData/hv-lane/cache:/cache
+      - /DATA/Media:/media/videos:ro
+x-casaos:
+  id: za.co.tazger.hvlane
+  main: hv-lane
+  index: /
+  port_map: "3000"
+  scheme: http
+  icon: https://raw.githubusercontent.com/Thursty24/hv-lane-app/main/zimaos/icon.png
+  title:
+    en_US: HV LANE
+    en_us: HV LANE
+  tagline:
+    en_US: Your videos, hosted on your own terms.
+    en_us: Your videos, hosted on your own terms.
+  description:
+    en_US: A personal video library with collections, series, chapters, bookmarks and shared links.
+    en_us: A personal video library with collections, series, chapters, bookmarks and shared links.
+  author: TAZGER
+  developer: TAZGER
+  category: Media
+  architectures:
+    - amd64
+  version: "0.3.3"

@@ -1,0 +1,22 @@
+# Copy .env.example to .env, change the values in it, and run: docker compose up -d
+services:
+  hv-lane:
+    image: ghcr.io/thursty24/hv-lane:${VERSION:-latest}
+    container_name: hv-lane
+    restart: unless-stopped
+    # Gives running conversions time to stop.
+    stop_grace_period: 30s
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      PUID: ${PUID:-1000}
+      PGID: ${PGID:-1000}
+      TRUST_PROXY: ${TRUST_PROXY:-}
+    volumes:
+      # Accounts, collections and backups. Keep this on a local disk. SQLite is not safe on a network share.
+      - ${CONFIG:-./data/config}:/config
+      # Thumbnails. Safe to delete, because they are made again.
+      - ${CACHE:-./data/cache}:/cache
+      # Read-only, so HV LANE can never change your videos.
+      # For more folders, add lines such as "- /path/to/films:/media/films:ro".
+      - ${VIDEOS:?Set VIDEOS in the .env file to the folder that holds your videos}:/media/videos:ro
