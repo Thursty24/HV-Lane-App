@@ -4,13 +4,53 @@
 
 **Your videos, hosted on your own terms.**
 
-A personal video library that runs on your own server. Watch your videos in a web browser or with the Android app, at home and away.
+HV LANE brings your home videos and films together in one library, on your own server. Watch them in a web browser or with the Android app, at home and away. There is no cloud account, no subscription and no advertising.
 
-- Collections, series, chapters, bookmarks, tags and your own posters
+[Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Watching away from home](#watching-away-from-home)
+
+## What it does
+
+### Your library
+
+- Finds the videos in your folders by itself, and looks for new ones regularly
+- Reads the poster, description, chapters and recording date that are stored inside a video
+- Keeps every poster and thumbnail in its own shape, portrait or landscape
+- Tags, a creator and your own poster for each video
+- Searches titles, descriptions, tags and creators, and suggests related videos
+
+### Collections and series
+
+- Bring videos together in a collection, such as a holiday, in the order you like
+- Make a series, and the next video is ready when one ends
+- Give each its own poster
+
+### Watching
+
+- Continue where you stopped, on any device
 - Plays the original file when your device can, and converts it when it cannot
-- Subtitles, audio tracks, playback speed and casting to a TV with Google Cast
-- Links that let family and friends watch without an account
-- No cloud account and no subscription. HV LANE never changes your video files.
+- Chapters with their own colours in the timeline
+- Bookmarks with notes, which only you can see
+- Subtitles inside the video or beside it: SRT, ASS, SSA and WebVTT
+- A choice of audio track, quality and playback speed
+- Casting from the Android app to a TV with Google Cast
+
+### Sharing
+
+- A link lets family and friends watch a video, collection or series without an account
+- Add a password, an end date, a limit on views or a download button, and stop the link at any time
+- Visitors see only what you shared
+
+### Yours to run
+
+- An account for each person, with a choice of which libraries they can see
+- Daily backups, which you can download and restore, also on another server
+- A dark design with several colour themes
+- Your video files are only read, never changed
+
+### Good to know
+
+- Converting uses the processor of the server, not a graphics card. A large video, such as 4K HDR, can be heavy work for a small server.
+- Subtitles that are stored as pictures, such as PGS and VobSub, are not supported.
 
 ## 1. Install the server
 
