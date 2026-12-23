@@ -79,13 +79,15 @@ Create the administrator from a device at home. Then add a library and choose th
 2. Open it, and allow your browser to install apps if Android asks.
 3. Sign in with the address of your server, or choose Guest to open a link that you were sent.
 
-The app is not in the Play Store, so it does not update by itself. Install a new version over the old one. Only download it from this page.
+From version 0.3.6, the app looks here for a new version every few hours. When there is one, tap Update: it downloads it, checks that it really is HV LANE, and Android asks you to install it. The first time, Android asks you to allow HV LANE to install updates. You can turn the check off in the app's Settings, or download a new version from this page yourself and install it over the old one.
 
 ## Watching away from home
 
 HV LANE does not provide HTTPS itself. Put a reverse proxy, such as Nginx Proxy Manager or Caddy, in front of it, and do not open port 3000 to the internet. Set `TRUST_PROXY` to the address that the proxy connects from.
 
 ## Update
+
+From version 0.3.6, administrators see a notice in the web interface when a new version is out. HV LANE asks GitHub once a day; turn this off under Settings, About.
 
 Make a backup under Settings, Backups. Then have ZimaOS or CasaOS update the app, or run `docker compose pull` and `docker compose up -d`. HV LANE also makes a backup itself before it changes its database.
 
