@@ -20,3 +20,6 @@ services:
       # Read-only, so HV LANE can never change your videos.
       # For more folders, add lines such as "- /path/to/films:/media/films:ro".
       - ${VIDEOS:?Set VIDEOS in the .env file to the folder that holds your videos}:/media/videos:ro
+      # Optional: a folder on another disk for copies of the backups. Then choose /backup-copy
+      # under Settings, Backups.
+      # - /path/on/another/disk:/backup-copy

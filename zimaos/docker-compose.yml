@@ -20,6 +20,8 @@ services:
       - /DATA/AppData/hv-lane/config:/config
       - /DATA/AppData/hv-lane/cache:/cache
       - /DATA/Media:/media/videos:ro
+      # Optional: copies of the backups on another disk. Choose /backup-copy under Settings, Backups.
+      # - /media/OTHER-DISK/hv-lane-backups:/backup-copy
 x-casaos:
   id: za.co.tazger.hvlane
   main: hv-lane

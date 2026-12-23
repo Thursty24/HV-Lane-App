@@ -43,7 +43,7 @@ HV LANE brings your home videos and films together in one library, on your own s
 ### Yours to run
 
 - An account for each person, with a choice of which libraries they can see
-- Daily backups, which you can download and restore, also on another server
+- Daily backups, which you can download and restore, also on another server, and copy to a second disk by themselves
 - A dark design with several colour themes
 - Your video files are only read, never changed
 
