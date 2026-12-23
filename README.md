@@ -75,7 +75,7 @@ Create the administrator from a device at home. Then add a library and choose th
 
 ## 2. Install the Android app
 
-1. Download the APK from the [latest release](https://github.com/Thursty24/hv-lane-app/releases/latest) on your phone. It needs Android 8 or later.
+1. Download the APK from the [latest release](https://github.com/Thursty24/HV-Lane-App/releases/latest) on your phone. It needs Android 8 or later.
 2. Open it, and allow your browser to install apps if Android asks.
 3. Sign in with the address of your server, or choose Guest to open a link that you were sent.
 

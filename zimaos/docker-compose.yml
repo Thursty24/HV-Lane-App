@@ -28,7 +28,7 @@ x-casaos:
   index: /
   port_map: "3000"
   scheme: http
-  icon: https://raw.githubusercontent.com/Thursty24/hv-lane-app/main/zimaos/icon.png
+  icon: https://raw.githubusercontent.com/Thursty24/HV-Lane-App/main/zimaos/icon.png
   title:
     en_US: HV LANE
     en_us: HV LANE
@@ -43,4 +43,4 @@ x-casaos:
   category: Media
   architectures:
     - amd64
-  version: "0.3.3"
+  version: "0.3.4"
