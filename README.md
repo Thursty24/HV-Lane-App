@@ -23,6 +23,8 @@ HV LANE brings your home videos and films together in one library, on your own s
 - Add a library of photos (JPEG and PNG). It stays apart from the videos, under its own Photos item
 - Your folders are the albums, one inside the other
 - Photos show in their own shape and the right way up, in a viewer you swipe through
+- Share an album or one photo with family through a link, no account needed. Where a photo was taken and with which phone or camera is left out, and the link works until you stop it
+- In the Android app too
 
 ### Collections and series
 
