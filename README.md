@@ -18,6 +18,12 @@ HV LANE brings your home videos and films together in one library, on your own s
 - Tags, a creator and your own poster for each video
 - Searches titles, descriptions, tags and creators, and suggests related videos
 
+### Photos
+
+- Add a library of photos (JPEG and PNG). It stays apart from the videos, under its own Photos item
+- Your folders are the albums, one inside the other
+- Photos show in their own shape and the right way up, in a viewer you swipe through
+
 ### Collections and series
 
 - Bring videos together in a collection, such as a holiday, in the order you like
