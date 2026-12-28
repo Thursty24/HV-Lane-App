@@ -46,6 +46,7 @@ HV LANE brings your home videos and films together in one library, on your own s
 
 - An app for Google TV, made for the remote, with your videos, collections, series and photos
 - Jump to a chapter from a strip of pictures, and choose subtitles, audio and speed
+- Dolby Digital, Dolby Digital Plus and DTS go to your soundbar or receiver as they are, when it can take them
 - Your albums as a slideshow
 - Sign in with a code from your phone or computer, so there is no password to type with the remote
 
