@@ -4,9 +4,9 @@
 
 **Your videos, hosted on your own terms.**
 
-HV LANE brings your home videos and films together in one library, on your own server. Watch them in a web browser or with the Android app, at home and away. There is no cloud account, no subscription and no advertising.
+HV LANE brings your home videos and films together in one library, on your own server. Watch them in a web browser or with the app for Android phones and Google TV, at home and away. There is no cloud account, no subscription and no advertising.
 
-[Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Watching away from home](#watching-away-from-home)
+[Install the server](#1-install-the-server) · [Install the Android app](#2-install-the-android-app) · [Install it on Google TV](#3-install-it-on-google-tv) · [Watching away from home](#watching-away-from-home)
 
 ## What it does
 
@@ -41,6 +41,13 @@ HV LANE brings your home videos and films together in one library, on your own s
 - Subtitles inside the video or beside it: SRT, ASS, SSA and WebVTT
 - A choice of audio track, quality and playback speed
 - Casting from the Android app to a TV with Google Cast
+
+### On your TV
+
+- An app for Google TV, made for the remote, with your videos, collections, series and photos
+- Jump to a chapter from a strip of pictures, and choose subtitles, audio and speed
+- Your albums as a slideshow
+- Sign in with a code from your phone or computer, so there is no password to type with the remote
 
 ### Sharing
 
@@ -85,9 +92,18 @@ Create the administrator from a device at home. Then add a library and choose th
 
 1. Download the APK from the [latest release](https://github.com/Thursty24/HV-Lane-App/releases/latest) on your phone. It needs Android 8 or later.
 2. Open it, and allow your browser to install apps if Android asks.
-3. Sign in with the address of your server, or choose Guest to open a link that you were sent.
+3. Sign in. At home, the app finds a server that uses port 3000 by itself; otherwise type its address. Or choose Guest to open a link that you were sent.
 
 From version 0.3.6, the app looks here for a new version every few hours. When there is one, tap Update: it downloads it, checks that it really is HV LANE, and Android asks you to install it. The first time, Android asks you to allow HV LANE to install updates. You can turn the check off in the app's Settings, or download a new version from this page yourself and install it over the old one.
+
+## 3. Install it on Google TV
+
+The TV uses the same APK as the phone. The sign-in code needs version 0.5.0 of the server.
+
+1. Copy the APK from the [latest release](https://github.com/Thursty24/HV-Lane-App/releases/latest) to the TV, with a USB stick or an app that sends files to the TV.
+2. Open it with a file manager on the TV, and allow that app to install apps if the TV asks.
+3. Open HV LANE and choose your server. The TV shows a code.
+4. On your phone, open HV LANE and go to Settings, Add a TV. On a computer, go to Settings, Account. Enter the code.
 
 ## Watching away from home
 
